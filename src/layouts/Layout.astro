@@ -1,4 +1,6 @@
 ---
+import '@fontsource-variable/geist';
+import '@fontsource-variable/geist/wght-italic.css';
 import '@fontsource/ibm-plex-mono/400.css';
 import '@fontsource/ibm-plex-mono/400-italic.css';
 import '@fontsource/ibm-plex-mono/600.css';
@@ -35,7 +37,7 @@ const pageTitle = title ? `${title} | ${SITE.title}` : SITE.title;
 		<title>{pageTitle}</title>
 		<Seo title={title ?? SITE.title} description={description} type={type} datetime={datetime} />
 	</head>
-	<body class="bg-white font-mono text-[15px] text-black antialiased sm:text-base">
+	<body class="bg-white font-sans text-base text-black antialiased">
 		<div class="mx-auto w-full max-w-[68ch] px-6 pt-16 pb-32 sm:pt-28 sm:pb-48">
 			<SiteHeader />
 			<main class="mt-20 sm:mt-32">

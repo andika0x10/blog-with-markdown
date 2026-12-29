@@ -1,8 +1,10 @@
 @import "tailwindcss";
 
 @theme {
+  --font-sans: "Geist Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
   --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   --color-mute: #6b6b6b;
+  --text-title: 1rem;
 }
 
 @layer base {
@@ -22,13 +24,8 @@
     margin-top: 1.5rem;
   }
 
-  .post h1,
-  .post h2 {
-    @apply mt-16 text-xl font-semibold leading-snug;
-  }
-
-  .post h3,
-  .post h4 {
+  /* Tulis ## saja. Level lain disamakan supaya tetap konsisten kalau terpakai. */
+  .post :is(h1, h2, h3, h4, h5, h6) {
     @apply mt-12 font-semibold leading-snug;
   }
 
