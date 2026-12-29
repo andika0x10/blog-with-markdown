@@ -16,7 +16,7 @@
 
 @layer components {
   .post {
-    line-height: 1.8;
+    line-height: 1.7;
     overflow-wrap: break-word;
   }
 
@@ -98,6 +98,18 @@
 
   .post .katex-display {
     @apply overflow-x-auto overflow-y-hidden py-2;
+  }
+
+  /* Rata kiri kanan mulai 640px. Di HP sela antar kata jadi terlalu lebar. */
+  @media (width >= 40rem) {
+    .post :is(p, li) {
+      text-align: justify;
+      hyphens: auto;
+    }
+
+    .post pre {
+      text-align: left;
+    }
   }
 }
 

@@ -1,0 +1,29 @@
+diff --git a/src/layouts/Layout.astro b/src/layouts/Layout.astro
+index 8f6cb28..a81b03b 100644
+--- a/src/layouts/Layout.astro
++++ b/src/layouts/Layout.astro
+@@ -38,9 +38,9 @@ const pageTitle = title ? `${title} | ${SITE.title}` : SITE.title;
+ 		<Seo title={title ?? SITE.title} description={description} type={type} datetime={datetime} />
+ 	</head>
+ 	<body class="bg-white font-sans text-base text-black antialiased">
+-		<div class="mx-auto w-full max-w-[68ch] px-6 pt-16 pb-32 sm:pt-28 sm:pb-48">
++		<div class="mx-auto w-full max-w-[38rem] px-6 pt-16 pb-32 sm:pt-20 sm:pb-48">
+ 			<SiteHeader />
+-			<main class="mt-20 sm:mt-32">
++			<main class="mt-20 sm:mt-20">
+ 				<slot />
+ 			</main>
+ 		</div>
+diff --git a/src/styles/global.css b/src/styles/global.css
+index 6122457..2fee5f5 100644
+--- a/src/styles/global.css
++++ b/src/styles/global.css
+@@ -16,7 +16,7 @@
+ 
+ @layer components {
+   .post {
+-    line-height: 1.8;
++    line-height: 1.7;
+     overflow-wrap: break-word;
+   }
+ 

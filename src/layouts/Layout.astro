@@ -38,9 +38,9 @@ const pageTitle = title ? `${title} | ${SITE.title}` : SITE.title;
 		<Seo title={title ?? SITE.title} description={description} type={type} datetime={datetime} />
 	</head>
 	<body class="bg-white font-sans text-base text-black antialiased">
-		<div class="mx-auto w-full max-w-[68ch] px-6 pt-16 pb-32 sm:pt-28 sm:pb-48">
+		<div class="mx-auto w-full max-w-[38rem] px-6 pt-16 pb-32 sm:pt-20 sm:pb-48">
 			<SiteHeader />
-			<main class="mt-20 sm:mt-32">
+			<main class="mt-20 sm:mt-20">
 				<slot />
 			</main>
 		</div>
