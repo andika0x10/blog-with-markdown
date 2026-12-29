@@ -1,0 +1,28 @@
+diff --git a/src/components/PostHeader.tsx b/src/components/PostHeader.tsx
+index 26d50c6..529d09e 100644
+--- a/src/components/PostHeader.tsx
++++ b/src/components/PostHeader.tsx
+@@ -9,7 +9,7 @@ export default function PostHeader({ title, datetime }: Props) {
+   return (
+     <header>
+       <h1 className="text-title leading-snug font-semibold">{title}</h1>
+-      <time dateTime={datetime.toISOString()} className="mt-4 block text-mute">
++      <time dateTime={datetime.toISOString()} className="mt-4 block text-sm text-mute">
+         {formatDateTime(datetime)}
+       </time>
+     </header>
+diff --git a/src/components/PostList.tsx b/src/components/PostList.tsx
+index f7e639c..b301314 100644
+--- a/src/components/PostList.tsx
++++ b/src/components/PostList.tsx
+@@ -14,8 +14,8 @@ export default function PostList({ posts }: { posts: Post[] }) {
+   return (
+     <ul className="space-y-8 sm:space-y-6">
+       {posts.map((post) => (
+-        <li key={post.id} className="grid gap-1 sm:grid-cols-[18ch_1fr] sm:gap-x-8">
+-          <time dateTime={post.datetime.toISOString()} className="text-mute">
++        <li key={post.id} className="grid gap-1 sm:grid-cols-[18ch_1fr] sm:items-baseline sm:gap-x-8">
++          <time dateTime={post.datetime.toISOString()} className="text-sm text-mute">
+             {formatDate(post.datetime)}
+           </time>
+           <a href={`/posts/${post.id}`} className="underline decoration-neutral-300 underline-offset-4 hover:decoration-black">

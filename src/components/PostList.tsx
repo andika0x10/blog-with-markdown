@@ -14,8 +14,8 @@ export default function PostList({ posts }: { posts: Post[] }) {
   return (
     <ul className="space-y-8 sm:space-y-6">
       {posts.map((post) => (
-        <li key={post.id} className="grid gap-1 sm:grid-cols-[18ch_1fr] sm:gap-x-8">
-          <time dateTime={post.datetime.toISOString()} className="text-mute">
+        <li key={post.id} className="grid gap-1 sm:grid-cols-[18ch_1fr] sm:items-baseline sm:gap-x-8">
+          <time dateTime={post.datetime.toISOString()} className="text-sm text-mute">
             {formatDate(post.datetime)}
           </time>
           <a href={`/posts/${post.id}`} className="underline decoration-neutral-300 underline-offset-4 hover:decoration-black">
