@@ -18,7 +18,7 @@ export default function PostList({ posts }: { posts: Post[] }) {
           <time dateTime={post.datetime.toISOString()} className="text-sm text-mute">
             {formatDate(post.datetime)}
           </time>
-          <a href={`/posts/${post.id}`} className="underline decoration-neutral-300 underline-offset-4 hover:decoration-black">
+          <a href={`/posts/${post.id}`} className="underline decoration-neutral-600 underline-offset-4 hover:decoration-white">
             {post.title}
           </a>
         </li>
